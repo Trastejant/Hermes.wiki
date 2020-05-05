@@ -129,6 +129,9 @@ De esta forma, las peticiones quedarían de la siguiente forma:
 ```
 Y se vería así: 
 
+![botones]()
+
+
 Cuando alguien pulse que quiere ir al cine atacará al endpoint https://www.tuOtraUrl.com/si/1
 Si no quieren ir a la bolera será el https://www.tuUrl.com/no/3, etc...
 
