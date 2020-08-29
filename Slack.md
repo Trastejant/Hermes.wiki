@@ -8,7 +8,7 @@ Si estás ejecutando Hermes desde un docker ve al fichero docker-compose.yml y e
 
 SLACK_TOKEN: _tuToken_
 
-Sustituye _tuToken_ por el token que tengas para tu aplicación de SLACK ([Aquí](https://slack.com/intl/es-es/help/articles/215770388-Crear-y-volver-a-generar-tokens-de-API) te explican como conseguirlo) 
+:warning:  Sustituye _tuToken_ por el token que tengas para tu aplicación de SLACK ([Aquí](https://slack.com/intl/es-es/help/articles/215770388-Crear-y-volver-a-generar-tokens-de-API) te explican como conseguirlo) 
 
 ## endpoints
 
@@ -83,7 +83,7 @@ Pero ahora nos gustaría saber si la gente ha dicho que sí o que no. Una forma 
 * https:www.midominio.com/si
 * https:www.midominio.com/no
 
-La implementación por detrás de estos endpoint escapa a esta explicación, pero lo logico sería tener un contador de las veces que se ha accedido a cada una. 
+La implementación por detrás de estos endpoint escapa a esta explicación, pero lo lógico sería tener un contador de las veces que se ha accedido a cada una. 
 
 Pero solo con esto no tenemos forma de saber que plan ha resultado vencedor, ya que las tres preguntas atacarán a los mismos endpoint. Una forma de solucionarlo sería crear tantos endpoint como preguntas hagamos, pero esto resulta poco practico ya que habríamos tardado menos en llamar a todos los miembros del canal que en el crear toda esta estructura. Una forma más elegante es usar el task_id. 
 
