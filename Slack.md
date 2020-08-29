@@ -129,7 +129,7 @@ De esta forma, las peticiones quedarían de la siguiente forma:
 ```
 Y se vería así: 
 
-![botones]()
+![botones](https://github.com/Trastejant/Hermes/blob/master/doc.jpeg)
 
 
 Cuando alguien pulse que quiere ir al cine atacará al endpoint https://www.tuOtraUrl.com/si/1
